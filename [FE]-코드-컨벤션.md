@@ -3,12 +3,15 @@
 <h2>1️⃣ import 순서</h2>
 <pre><code>// 순서
 
-1. 외부 라이브러리
-2. 컴포넌트
-3. 훅
-4. 유틸
-5. 타입
-6. 스타일
+- 1순위: 외부 라이브러리
+- 2순위: FSD: app
+- 3순위: FSD: pages
+- 4순위: FSD: widgets
+- 5순위: FSD: features
+- 6순위: FSD: shared/types를 제외한 폴더
+- 7순위: FSD: shared/types
+- 8순위: css
+
 </code></pre>
 <ul>
 <li>각 그룹은 줄로 구분, 그룹 내에서는 사용 순서대로 정렬</li>
