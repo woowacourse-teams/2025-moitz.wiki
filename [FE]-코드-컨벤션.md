@@ -3,20 +3,14 @@
 <h2>1️⃣ import 순서</h2>
 <pre><code>// 순서
 
-
-- 1순위: 외부 라이브러리
-
-- 2순위: FSD: app
-- 3순위: FSD: pages
-- 4순위: FSD: widgets
-- 5순위: FSD: features
-
-- 6순위: FSD: shared/types를 제외한 폴더
-
-- 7순위: FSD: shared/types
-
-- 8순위: css
-
+- **1순위:** 외부 라이브러리
+- **2순위:** FSD: app
+- **3순위:** FSD: pages
+- **4순위:** FSD: widgets
+- **5순위:** FSD: features
+- **6순위:** FSD: shared/types를 제외한 폴더
+- **7순위:** FSD: shared/types
+- **8순위:** css
 
 </code></pre>
 <ul>
