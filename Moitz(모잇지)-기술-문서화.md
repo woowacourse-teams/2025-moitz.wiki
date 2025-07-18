@@ -1,4 +1,3 @@
-# Moitz(모잇지) 기술 문서화
 > Welcome to the 2025-moitz wiki!
 
 
