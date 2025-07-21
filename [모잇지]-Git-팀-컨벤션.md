@@ -74,8 +74,8 @@ main                ← 배포용 (완전 안정)
 └─ dev              ← 공용 개발 브랜치
     ├─ fe/feat-login-api
     └─ be/feat-common-component ← 기능 브랜치
-                  ├─ feat#123     ← 개인 작업 브랜치
-                  └─ feat#125     ← 개인 작업 브랜치
+                  ├─ feat/#123     ← 개인 작업 브랜치
+                  └─ feat/#125     ← 개인 작업 브랜치
 ```
 
 ## 브랜치 권한
