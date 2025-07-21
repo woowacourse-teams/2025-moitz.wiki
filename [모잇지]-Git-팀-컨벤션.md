@@ -60,7 +60,7 @@ ex) be/feat-common-component
 * **개인 작업**
 
 ```js
-feat#이슈번호  
+feat/#이슈번호  
   
 ex) feat/#123
 ex) feat/#456
