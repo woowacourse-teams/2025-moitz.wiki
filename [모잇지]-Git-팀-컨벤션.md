@@ -62,8 +62,8 @@ ex) be/feat-common-component
 ```js
 feat#이슈번호  
   
-ex) feat#123
-ex) feat#456
+ex) feat/#123
+ex) feat/#456
   ```
 
 ## 브랜치 사용 흐름 예시
