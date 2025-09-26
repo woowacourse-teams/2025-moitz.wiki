@@ -14,3 +14,8 @@
 Lighthouse SEO 에러 해결을 위한 robots.txt 환경별 설정 및 메타 태그 최적화
 - [🔗 해당 PR 링크 바로가기](https://github.com/woowacourse-teams/2025-moitz/pull/404)
 - [📜 관련 문서 바로가기](https://eunsoa.notion.site/Moitz-SEO-robots-txt-27ab5a1edfe480f785c5e00420360933)
+
+### [FE] perf: 로딩화면에서 발생하는 layout shift를 최소화
+로딩화면의 ProgressText 컴포넌트에서 발생하는 layout shift을 최소화
+- [🔗 해당 PR 링크 바로가기](https://github.com/woowacourse-teams/2025-moitz/pull/387)
+- [📜 관련 문서 바로가기](https://eunsoa.notion.site/Moitz-layout-shift-279b5a1edfe480449b08c016676c9626)
