@@ -3,7 +3,7 @@
 2. CloudFront / S3 캐시 설정캐시 정책 설정
 
 - [🔗 해당 PR 링크 바로가기](https://github.com/woowacourse-teams/2025-moitz/pull/397)
-- [📜 관련 문서 바로가기](https://www.notion.so/5-279b5a1edfe480f1a4f9f76f22a55a4f)
+- [📜 관련 문서 바로가기](http://notion.so/27ab5a1edfe48013a2a1c018af55e04d)
 
 ### [FE] perf: 네이버 지도 api의 Render Blocking을 제거하여 초기 로딩 성능 개선
 네이버 지도 API의 Render Blocking을 제거하여 초기 로딩 성능을 대폭 개선했어요.
