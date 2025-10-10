@@ -1,11 +1,11 @@
 ## 패키지 구조
 
 - 최상단 패키지는 계층 구조를 기준으로 한다.
-    - Infrastructure
+    - infrastructure (persistence, client)
     - application (service, dto)
     - domain (model, repository)
     - ui (controller)
-    - common (config, interceptor, exceptionHandler)
+    - common (config, interceptor, exception handler)
 
 ## 코드 스타일 컨벤션
 
@@ -45,6 +45,7 @@
     ```
 
 - 매개변수에 final 키워드를 붙인다.
+    - 단, 인터페이스의 메서드 시그니처에는 final을 제외한다.
 
 - 파라미터 길이가 길어지면 개행한다.
     1. 매개변수의 개수가 4개 이상이거나,
